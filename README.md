@@ -8,6 +8,8 @@ An end-to-end computer-vision pipeline that turns synchronized UAV thermal-infra
 
 ### **[Open the complete multimedia report →](https://bodhi584.github.io/multimodal-uav-wildlife-detection-yolov8/)**
 
+**▶ Demo videos (detections on the UAV footage):** [Thermal](https://bodhi584.github.io/multimodal-uav-wildlife-detection-yolov8/media/demo_thermal.mp4) · [RGB](https://bodhi584.github.io/multimodal-uav-wildlife-detection-yolov8/media/demo_rgb.mp4) · [Zero-shot thermal on new footage](https://bodhi584.github.io/multimodal-uav-wildlife-detection-yolov8/media/zero_shot_thermal.mp4)
+
 This is the primary project experience and the recommended first review. It presents the complete data-engineering, annotation, modeling, and evaluation story through RGB/Thermal comparisons, experiment evidence, and embedded inference videos.
 
 > **Recommended path:** Explore the report and saved experiment evidence first. To reuse the training workflow, open the notebook and load the linked Drive datasets or supply your own YOLO-format data. The datasets are hosted in Drive, not bundled in Git.
